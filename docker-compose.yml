@@ -1,6 +1,6 @@
 services:
   app:
-    image: fael3113/primeira-imagem-app
+    image: fael3113/desafio-relogio
     container_name: spring-relogio
     environment:
       SPRING_DATASOURCE_URL: ${DB_URL}
