@@ -61,7 +61,7 @@ public class RelogioService {
 		Sort sort = switch (ordenacao){
 			case MAIS_RECENTES -> Sort.by(Sort.Direction.DESC, "criadoEm");
 			case PRECO_CRESC -> Sort.by(Sort.Direction.ASC, "precoEmCentavos");
-			case PRECO_DESC -> Sort.by(Sort.Direction.DESC, "precoEmDescentos");
+			case PRECO_DESC -> Sort.by(Sort.Direction.DESC, "precoEmCentavos");
 			case DIAMETRRO_CRESC -> Sort.by(Sort.Direction.ASC, "diametroMm");
 			case RESISTENCIA_DESC -> Sort.by(Sort.Direction.DESC, "resistenciaAguaM");
 		};
