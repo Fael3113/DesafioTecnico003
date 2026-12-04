@@ -37,7 +37,7 @@ public class RelogioController {
 		@RequestParam(required = false) String ordenar
 	) {
 		return service.listar(pagina, porPagina, busca, marca, tipoMovimento,
-				materialCaixa, tipoVidro, resistenciaMin,
+				tipoVidro, materialCaixa, resistenciaMin,
 				resistenciaMax, precoMin, precoMax, diametroMin, diametroMax, ordenar);
 	}
 
@@ -47,7 +47,7 @@ public class RelogioController {
 	}
 
 	@PostMapping
-	public RelogioDto criar(@PathVariable CriarRelogioRequest req){
+	public RelogioDto criar(@RequestBody CriarRelogioRequest req){
 		return service.criar(req);
 	}
 
