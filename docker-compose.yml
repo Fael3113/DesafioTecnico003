@@ -14,7 +14,7 @@ services:
       retries: 10
 
   app:
-    image: fael3113/desafio-relogio-standalone
+    image: fael3113/desafio-relogio
     environment:
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/relogio
       SPRING_DATASOURCE_USERNAME: postgres
